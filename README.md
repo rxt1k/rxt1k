@@ -12,6 +12,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rxt1k/rxt1k/main/dancer.svg" alt="dancing ascii" width="640" />
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
 
 <h2 align="center">Tech stack</h2>
