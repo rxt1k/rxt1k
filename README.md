@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2a44&height=170&section=header&text=Ritik&fontSize=52&fontColor=e6edf3&fontAlignY=40" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a44,100:3b2f6b&height=200&section=header&text=Ritik&fontSize=56&fontColor=e6edf3&fontAlignY=38&animation=twinkling&desc=Full-stack%20developer&descSize=18&descAlignY=60&descColor=7AA2F7" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=520&height=30&lines=Full-stack+developer;BCA+student+%C2%B7+Indore%2C+India;Building+production-grade+web+apps" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=7AA2F7&center=true&vCenter=true&width=560&height=32&lines=Building+production-grade+web+apps;React+%C2%B7+TypeScript+%C2%B7+Node+%C2%B7+Python;Real-time+apps+%26+3D+browser+games;BCA+student+%C2%B7+Indore%2C+India" alt="typing" />
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=rxt1k&label=Profile+views&color=1f2a44&style=flat-square" />
-<img src="https://img.shields.io/github/followers/rxt1k?label=Followers&style=flat-square&color=1f2a44&labelColor=0d1117" />
-<img src="https://img.shields.io/github/stars/rxt1k?label=Stars&style=flat-square&color=1f2a44&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=rxt1k&label=Profile+views&color=1f2a44&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/rxt1k?label=Followers&style=for-the-badge&color=1f2a44&labelColor=0d1117" />
+<img src="https://img.shields.io/github/stars/rxt1k?label=Stars&style=for-the-badge&color=1f2a44&labelColor=0d1117" />
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
 
-## Tech stack
+<h2 align="center">Tech stack</h2>
 
 <div align="center">
 
@@ -60,20 +60,9 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
 
-## Selected projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Nexora** | Live classroom platform with real-time video | React · Node · WebRTC |
-| **Digital Seller** | Production reseller panel with payments and API integration | Node · Express · REST |
-| **Apna Indore** | 2D city-life browser game set in Indore | Canvas · JavaScript |
-| **Spider-Man Swing** | Open-world web-swinging game with mobile touch controls | Three.js |
-
-<br/>
-
-## GitHub dashboard
+<h2 align="center">GitHub dashboard</h2>
 
 <div align="center">
 
@@ -86,10 +75,28 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
+
+<h2 align="center">Contribution snake</h2>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2a44,100:0d1117&height=90&section=footer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rxt1k/rxt1k/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rxt1k/rxt1k/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/rxt1k/rxt1k/output/github-snake-dark.svg" width="98%" />
+</picture>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
+
+<h2 align="center">Trophies</h2>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=rxt1k&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" width="98%" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a44,100:3b2f6b&height=110&section=footer&animation=twinkling" width="100%" />
