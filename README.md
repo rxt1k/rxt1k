@@ -89,14 +89,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
-
-<h2 align="center">Trophies</h2>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rxt1k&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" width="98%" />
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a44,100:3b2f6b&height=110&section=footer&animation=twinkling" width="100%" />
