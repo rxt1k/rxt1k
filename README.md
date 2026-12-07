@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rxt1k/rxt1k/main/dancer.svg" alt="dancing ascii" width="640" />
+<img src="https://raw.githubusercontent.com/rxt1k/rxt1k/main/dance.svg" alt="dancing ascii" width="640" />
 
 </div>
 
