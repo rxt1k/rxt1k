@@ -91,21 +91,27 @@ I'm a **full-stack developer and BCA student from Indore** who enjoys turning id
 <!-- ═══════════════ PROJECTS ═══════════════ -->
 ## 🚀 Featured Projects
 
-<!-- Replace REPO_NAME_1 / REPO_NAME_2 etc. with your real repository names -->
 <div align="center">
 
-<a href="https://github.com/rxt1k/REPO_NAME_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_1&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 1"/>
+<a href="https://github.com/rxt1k/musick">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=musick&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="musick"/>
 </a>
-<a href="https://github.com/rxt1k/REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 2"/>
+<a href="https://github.com/rxt1k/cafesys">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=cafesys&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="cafesys"/>
 </a>
 
-<a href="https://github.com/rxt1k/REPO_NAME_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_3&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 3"/>
+<a href="https://github.com/rxt1k/Ritmator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=Ritmator&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Ritmator"/>
 </a>
-<a href="https://github.com/rxt1k/REPO_NAME_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_4&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 4"/>
+<a href="https://github.com/rxt1k/indore-sim-2d">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=indore-sim-2d&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="indore-sim-2d"/>
+</a>
+
+<a href="https://github.com/rxt1k/spiderman-multi">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=spiderman-multi&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="spiderman-multi"/>
+</a>
+<a href="https://github.com/rxt1k/ritikql">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=ritikql&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="ritikql"/>
 </a>
 
 </div>
