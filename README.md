@@ -21,15 +21,14 @@
 ```text
         .-"""-.                 ritik@indore
        / .===. \                ─────────────────────────────
-       \/ 6 6 \/                OS ........ Chai-powered brain ☕
-       ( \___/ )                Role ...... Full-stack developer
-    ___ \_____/ ___             Studying .. BCA
-   /   \  |||  /   \            Location .. Indore, India 🇮🇳
-  /  /|  \___/  |\  \           Shell ..... React · Node · Three.js
- /__/ |  /   \  | \__\          Editor .... VS Code
-      | /     \ |               Building .. 3D browser games, real-time apps
-      |/_______\|               Learning ... Shaders, system design, Rust
-                                Status .... Shipping 🚀
+       \/ 6 6 \/                Role ...... Full-stack developer
+       ( \___/ )                Studying .. BCA
+    ___ \_____/ ___             Location .. Indore, India 🇮🇳
+   /   \  |||  /   \            Stack ..... React · Node · Three.js
+  /  /|  \___/  |\  \           Editor .... VS Code
+ /__/ |  /   \  | \__\          Building .. 3D browser games, real-time apps
+      | /     \ |               Learning ... Shaders, system design, Rust
+      |/_______\|               Status .... Shipping 🚀
 ```
 
 ## ▍ `~$ cat skills.json`
@@ -41,8 +40,7 @@
   "backend":   ["Node.js", "Express", "REST APIs", "WebSockets"],
   "languages": ["JavaScript", "TypeScript", "Python", "C++"],
   "databases": ["MySQL", "MongoDB", "Firebase", "Supabase"],
-  "tools":     ["Git", "GitHub", "Docker", "Linux", "Postman", "Figma", "Vercel", "Netlify"],
-  "superpower": "Debugging after chai"
+  "tools":     ["Git", "GitHub", "Docker", "Linux", "Postman", "Figma", "Vercel", "Netlify"]
 }
 ```
 
@@ -53,25 +51,31 @@
 
 </div>
 
-## ▍ `~$ ls projects/`
+## ▍ `~$ ls pinned/`
 
-```text
-drwxr-xr-x  backrooms-horror/   → 3D first-person horror game, single HTML file, Three.js
-drwxr-xr-x  indore-sim-2d/      → browser life-sim set in my own city
-drwxr-xr-x  realtime-apps/      → live multi-user web apps (React + Node)
-drwxr-xr-x  open-source/        → contributions to community projects
-```
-
-<!-- When your repos are public, replace with pinned cards like:
-<a href="https://github.com/rxt1k/REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO&theme=gotham&hide_border=true&bg_color=0d1117" /></a>
+<!--
+  HOW TO FILL THIS IN:
+  Replace each REPO-1 ... REPO-6 below with the exact name of your pinned repository
+  (the part after github.com/rxt1k/). Delete any card you don't need.
 -->
+
+<div align="center">
+
+<a href="https://github.com/rxt1k/REPO-1"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO-1&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff3cac" /></a>
+<a href="https://github.com/rxt1k/REPO-2"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO-2&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff3cac" /></a>
+<a href="https://github.com/rxt1k/REPO-3"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO-3&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff3cac" /></a>
+<a href="https://github.com/rxt1k/REPO-4"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO-4&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff3cac" /></a>
+<a href="https://github.com/rxt1k/REPO-5"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO-5&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff3cac" /></a>
+<a href="https://github.com/rxt1k/REPO-6"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO-6&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff3cac" /></a>
+
+</div>
 
 ## ▍ `~$ git log --graph`
 
 ```mermaid
 gitGraph
    commit id: "hello world"
-   commit id: "learn HTML/CSS/JS"
+   commit id: "HTML / CSS / JS"
    branch frameworks
    checkout frameworks
    commit id: "React + Node"
@@ -81,14 +85,9 @@ gitGraph
    branch 3d-web
    checkout 3d-web
    commit id: "Three.js worlds"
-   commit id: "Backrooms + Indore Sim"
+   commit id: "3D browser games"
    checkout main
-   merge 3d-web
-   branch open-source
-   checkout open-source
-   commit id: "first merged PR"
-   checkout main
-   merge open-source tag: "now"
+   merge 3d-web tag: "now"
 ```
 
 ## ▍ `~$ pipeline --how-i-build`
@@ -100,19 +99,8 @@ flowchart LR
     C --> D[🧪 Break it]
     D --> E[✨ Polish]
     E --> F([🚀 Ship])
-    D -. chai ☕ .-> C
+    D -. fix .-> C
 ```
-
-## ▍ `~$ ./achievements.sh`
-
-<div align="center">
-
-[![Merged](https://img.shields.io/badge/%E2%9C%94_MERGED-classical--music--escape--room_%23299-2ea043?style=for-the-badge&labelColor=0d1117)](https://github.com/hannahro15/classical-music-themed-escape-room/pull/299)
-[![Open](https://img.shields.io/badge/%E2%8F%B3_IN_REVIEW-qalaa_%23259-7c3aed?style=for-the-badge&labelColor=0d1117)](https://github.com/robustusforeal/qalaa/pull/259)
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=rxt1k&theme=matrix&no-frame=true&no-bg=true&margin-w=12&column=7" />
-
-</div>
 
 ## ▍ `~$ top --github`
 
@@ -127,19 +115,6 @@ flowchart LR
 
 </div>
 
-<details>
-<summary><b>🔓 ~$ sudo reveal --secret</b></summary>
-
-<br/>
-
-```text
-[sudo] password for ritik: ********
-> Secret unlocked: this README has no snake. It has a pulse. 💓
-> Hint: the best commits are made at 2 AM.
-```
-
-</details>
-
 ## ▍ `~$ ping ritik`
 
 <div align="center">
@@ -151,9 +126,7 @@ flowchart LR
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="75%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1200&color=00FF9C&center=true&vCenter=true&width=560&height=30&lines=%5Bexit+0%5D+thanks+for+stopping+by;%7E%24+open+to+collabs+and+open-source+work" alt="footer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1200&color=00FF9C&center=true&vCenter=true&width=560&height=30&lines=%5Bexit+0%5D+thanks+for+stopping+by;%7E%24+open+to+collabs" alt="footer" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7c3aed,100:ff3cac&height=8&section=footer" width="100%" />
 
