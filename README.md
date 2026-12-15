@@ -1,90 +1,155 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,35:7c3aed,70:ff3cac,100:ffb347&height=260&section=header&text=RITIK&fontSize=100&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-stack%20%C2%B7%203D%20Web%20%C2%B7%20Real-time&descSize=22&descAlignY=62&descColor=ffffff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:312e81,100:0e7490&height=240&section=header&text=Ritik&fontSize=84&fontColor=e2e8f0&fontAlignY=42&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%203D%20Web%20%C2%B7%20Real-Time%20Systems&descSize=18&descAlignY=64&descColor=94a3b8" width="100%" alt="Ritik"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2600&pause=800&color=00F0FF&center=true&vCenter=true&random=false&width=820&height=60&lines=BUILDING+3D+WORLDS+IN+THE+BROWSER;SHIPPING+REAL-TIME+APPS;REACT+%C2%B7+NODE+%C2%B7+THREE.JS;DESIGN+%C2%B7+CODE+%C2%B7+DEPLOY" alt="headline" />
+<a href="https://github.com/rxt1k">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=700&height=45&lines=I+build+fast%2C+interactive+web+experiences;3D+in+the+browser+with+Three.js+and+WebGL;Real-time+apps+with+Node%2C+WebSockets+and+React;Currently+exploring+shaders+and+Rust" alt="Typing intro"/>
+</a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9c?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/BASE-INDORE%2C_INDIA-ff3cac?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/MODE-OPEN_TO_COLLABS-7c3aed?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Based_in-Indore%2C_India-0e7490?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://img.shields.io/badge/Studying-BCA-312e81?style=flat-square&logo=academia&logoColor=white" alt="Education"/>
+<img src="https://img.shields.io/badge/Open_to-Collaborations-059669?style=flat-square&logo=handshake&logoColor=white" alt="Open to collabs"/>
+<img src="https://komarev.com/ghpvc/?username=rxt1k&label=Profile+views&color=0e7490&style=flat-square" alt="Views"/>
+<img src="https://img.shields.io/github/followers/rxt1k?label=Followers&style=flat-square&color=312e81&logo=github" alt="Followers"/>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+## 👨‍💻 About Me
+
+I'm a **full-stack developer and BCA student from Indore** who enjoys turning ideas into polished, high-performance products, especially ones that run in 3D inside the browser.
+
+| | |
+|---|---|
+| 🔭 **Building** | 3D browser games and real-time multiplayer experiences |
+| 🌱 **Learning** | GLSL shaders, WebGL internals, Rust |
+| ⚡ **Focus** | Performance, clean architecture, smooth UX |
+| 🤝 **Open to** | Freelance work, open-source, and team collaborations |
+| 💬 **Ask me about** | React, Three.js, Node.js, TypeScript, Firebase / Supabase |
+
+<br/>
+
+<!-- ═══════════════ TECH STACK ═══════════════ -->
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs,vite&theme=dark" alt="Frontend"/>
+
+**Backend & Languages**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,cpp&theme=dark" alt="Backend"/>
+
+**Databases & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,vercel,netlify&theme=dark" alt="Data"/>
+
+**Tools & Workflow**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma&theme=dark" alt="Tools"/>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ STATS ═══════════════ -->
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rxt1k&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f172a&title_color=22d3ee&icon_color=818cf8&text_color=cbd5e1&ring_color=22d3ee&border_radius=12" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rxt1k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&border_radius=12&langs_count=8" alt="Top languages"/>
+
+<br/>
+
+<img width="98%" src="https://streak-stats.demolab.com?user=rxt1k&theme=tokyonight&hide_border=true&background=0f172a&ring=22d3ee&fire=f472b6&currStreakLabel=22d3ee&sideLabels=818cf8&border_radius=12" alt="Streak"/>
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=rxt1k&bg_color=0f172a&color=22d3ee&line=818cf8&point=ffffff&area=true&area_color=312e81&hide_border=true&radius=12&custom_title=Contribution%20Activity" alt="Activity graph"/>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rxt1k/rxt1k/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rxt1k/rxt1k/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rxt1k/rxt1k/output/github-contribution-grid-snake-dark.svg"/>
+</picture>
+</div>
+
+<br/>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+## 🚀 Featured Projects
+
+<!-- Replace REPO_NAME_1 / REPO_NAME_2 etc. with your real repository names -->
+<div align="center">
+
+<a href="https://github.com/rxt1k/REPO_NAME_1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_1&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 1"/>
+</a>
+<a href="https://github.com/rxt1k/REPO_NAME_2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 2"/>
+</a>
+
+<a href="https://github.com/rxt1k/REPO_NAME_3">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_3&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 3"/>
+</a>
+<a href="https://github.com/rxt1k/REPO_NAME_4">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rxt1k&repo=REPO_NAME_4&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&icon_color=818cf8&border_radius=12" alt="Project 4"/>
+</a>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ HOW I WORK ═══════════════ -->
+## 🧠 How I Build
+
+```mermaid
+flowchart LR
+    A([💡 Idea]) --> B[🎨 Design<br/>Figma]
+    B --> C[⚛️ Build<br/>React · Three.js]
+    C --> D[🔌 Backend<br/>Node · Supabase]
+    D --> E[🧪 Test & Optimize]
+    E --> F([🚀 Deploy<br/>Vercel · Netlify])
+    F -.feedback.-> A
+```
+
+<br/>
+
+<!-- ═══════════════ TROPHIES ═══════════════ -->
+## 🏆 Achievements
+
+<div align="center">
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=rxt1k&theme=nord&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
+</div>
+
+<br/>
+
+<!-- ═══════════════ CONNECT ═══════════════ -->
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/rxt1k"><img src="https://img.shields.io/badge/GitHub-rxt1k-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/rit17k"><img src="https://img.shields.io/badge/Instagram-@rit17k-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=rxt1k&label=VISITORS&color=00f0ff&style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/github/followers/rxt1k?label=FOLLOWERS&style=for-the-badge&color=ff3cac&labelColor=0d1117&logo=github" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1200&color=94A3B8&center=true&vCenter=true&width=520&height=28&lines=Thanks+for+stopping+by.;Have+an+idea%3F+Let's+build+it+together." alt="Footer"/>
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7c3aed,100:ff3cac&height=70&section=header&animation=twinkling" width="100%" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=3000&pause=1000&color=FF3CAC&center=true&vCenter=true&width=600&height=50&lines=%E2%96%8D+PLAYER+PROFILE" alt="profile" />
-
-</div>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3500&pause=600&color=00FF9C&multiline=true&repeat=false&width=380&height=190&lines=%3E+name+%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%3A+Ritik;%3E+role+%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%3A+Full-stack+dev;%3E+studying+%C2%A0%C2%A0%3A+BCA;%3E+base+%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%3A+Indore%2C+India;%3E+building+%C2%A0%C2%A0%3A+3D+browser+games;%3E+learning+%C2%A0%C2%A0%3A+Shaders%2C+Rust;%3E+status+%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%3A+Shipping" alt="terminal" />
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rxt1k&theme=gotham&hide_border=true&include_all_commits=true&show_icons=true&bg_color=0d1117&title_color=00f0ff&icon_color=ff3cac&cache_seconds=1800" width="100%" />
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=%E2%96%8D+TECH+ARSENAL" alt="arsenal" />
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs,vite,nodejs,express,python,cpp&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,git,github,docker,linux,postman,vercel,netlify,vscode,figma&theme=dark" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb347,50:ff3cac,100:7c3aed&height=70&section=header&animation=twinkling" width="100%" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&height=50&lines=%E2%96%8D+COMMIT+RADAR" alt="commits" />
-
-<!-- Contribution calendar: reads your public contribution data directly from GitHub -->
-<img width="95%" src="https://ghchart.rshah.org/7c3aed/rxt1k" alt="contribution calendar" />
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=rxt1k&theme=gotham&hide_border=true&background=0d1117&ring=00f0ff&fire=ff3cac&currStreakLabel=00ff9c" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rxt1k&bg_color=0d1117&color=00f0ff&line=ff3cac&point=ffffff&area=true&area_color=7c3aed&hide_border=true" />
-
-<br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rxt1k&layout=donut&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00f0ff&cache_seconds=1800" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:00f0ff,100:7c3aed&height=70&section=header&animation=twinkling" width="100%" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=%E2%96%8D+LET'S+CONNECT" alt="connect" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-rxt1k-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rxt1k)
-[![Instagram](https://img.shields.io/badge/Instagram-@rit17k-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rit17k)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
-[![Email](https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=14&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&height=30&lines=THANKS+FOR+STOPPING+BY;OPEN+TO+COLLABS" alt="footer" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,35:7c3aed,70:ff3cac,100:ffb347&height=140&section=footer&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0e7490&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer wave"/>
 
 </div>
