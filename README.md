@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f2a44,100:3b2f6b&height=240&section=header&text=Ritik&fontSize=70&fontColor=e6edf3&fontAlignY=40&animation=fadeIn&desc=Full-stack%20developer%20%C2%B7%203D%20web%20%C2%B7%20Real-time%20apps&descSize=18&descAlignY=62&descColor=7AA2F7" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f2a44,100:3b2f6b&height=260&section=header&text=Ritik&fontSize=80&fontColor=e6edf3&fontAlignY=38&animation=fadeIn&desc=Full-stack%20developer%20%C2%B7%203D%20web%20%C2%B7%20Real-time%20apps&descSize=18&descAlignY=60&descColor=7AA2F7" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=7AA2F7&center=true&vCenter=true&random=false&width=640&height=40&lines=Building+production-grade+web+apps;React+%C2%B7+TypeScript+%C2%B7+Node+%C2%B7+Python;Real-time+apps+%26+3D+browser+games;Open+source+contributor+%F0%9F%8E%BB;BCA+student+%C2%B7+Indore%2C+India" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=7AA2F7&center=true&vCenter=true&random=false&width=700&height=40&lines=Building+production-grade+web+apps;React+%C2%B7+TypeScript+%C2%B7+Node+%C2%B7+Python;3D+browser+games+with+Three.js;Open+source+contributor+%F0%9F%8E%BB;BCA+student+%C2%B7+Indore%2C+India" alt="typing" />
 
 <br/><br/>
 
@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1500&color=C0CAF5&center=true&vCenter=true&width=700&height=60&lines=I+turn+ideas+into+fast%2C+polished+web+apps.;Currently+exploring+Three.js%2C+real-time+systems+and+Rust+docs." alt="about" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1500&color=C0CAF5&center=true&vCenter=true&width=700&height=60&lines=I+turn+ideas+into+fast%2C+polished+web+apps.;Exploring+Three.js%2C+real-time+systems+and+game+dev." alt="about" />
 
 </div>
 
@@ -33,10 +33,26 @@ const ritik = {
   location: "Indore, India 🇮🇳",
   studying: "BCA",
   currentlyBuilding: ["3D browser games", "Real-time apps"],
+  currentlyLearning: ["Three.js shaders", "System design", "Rust"],
   openSource: ["classical-music-themed-escape-room", "qalaa"],
+  askMeAbout: ["React", "Node.js", "Three.js", "Browser games"],
   funFact: "I debug better after chai ☕",
 } as const;
 ```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
+
+<h2 align="center">🎮 What I'm building</h2>
+
+<div align="center">
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| 🕯️ **3D Backrooms Horror** | First-person horror game that runs in a single HTML file | Three.js · JavaScript |
+| 🏙️ **Indore Sim 2D** | Browser life-sim set in my own city | JavaScript · Canvas |
+| 🔴 **Real-time apps** | Live, multi-user web apps | React · Node · WebSockets |
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
 
@@ -50,7 +66,12 @@ const ritik = {
 <br/>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,npm,netlify,vercel,vscode,figma&theme=dark" />
 
-<br/><br/>
+</div>
+
+<details>
+<summary align="center"><b>📚 Show full badge list</b></summary>
+<br/>
+<div align="center">
 
 **Frontend**<br/>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -66,11 +87,9 @@ const ritik = {
 **Backend & Languages**<br/>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-FFCA28?style=for-the-badge&logo=python&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **Databases**<br/>
@@ -81,24 +100,22 @@ const ritik = {
 
 **Tools & Deployment**<br/>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
+</details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
 
 <h2 align="center">🚀 Featured projects</h2>
 
-<!-- Replace the repo names below with your own best projects. -->
+<!-- Replace YOUR-REPO-N with your real repo names (e.g. your Backrooms game and Indore Sim). -->
 
 <div align="center">
 
@@ -127,6 +144,20 @@ const ritik = {
 [![qalaa](https://img.shields.io/badge/Open-qalaa%20%23259-3b2f6b?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/robustusforeal/qalaa/pull/259)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
+
+<h2 align="center">🧭 My developer journey</h2>
+
+```mermaid
+timeline
+    title Ritik's path
+    Started : HTML, CSS, JavaScript
+    Leveled up : React, Node.js, databases
+    Went 3D : Three.js browser games
+    Now : Open source, real-time apps, BCA
+    Next : Rust, system design, bigger launches
+```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:3b2f6b,100:0d1117&height=2" width="100%" />
 
@@ -185,9 +216,8 @@ const ritik = {
 
 <div align="center">
 
-<!-- Add your real links below, then delete any you don't use. -->
-
 [![GitHub](https://img.shields.io/badge/GitHub-rxt1k-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rxt1k)
+[![Instagram](https://img.shields.io/badge/Instagram-@rit17k-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rit17k)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-USERNAME)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-3b2f6b?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO.example.com)
