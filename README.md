@@ -5,13 +5,15 @@
 <img src="./assets/title-about.svg" width="100%" alt="About me"/>
 <img src="./assets/about.svg" width="100%" alt="Ritik is a BCA student exploring shaders, WebGL and Rust, open to freelance and open source"/>
 
+<img src="./assets/title-services.svg" width="100%" alt="What I build"/>
+<img src="./assets/services.svg" width="100%" alt="Full-stack web apps, 3D on the web, real-time features, deployment"/>
+
 <img src="./assets/title-stack.svg" width="100%" alt="My stack"/>
 <img src="./assets/stack.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Three.js, Vite, Node.js, Express, Python, C++, MySQL, MongoDB, Firebase, Supabase, Vercel, Netlify, Git, GitHub, Docker, Linux, Postman, VS Code, Figma, GLSL, WebGL, Rust"/>
 
 <img src="./assets/title-activity.svg" width="100%" alt="Activity"/>
 <img src="./assets/metrics.svg" width="100%" alt="rxt1k GitHub contribution numbers and calendar"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rxt1k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1022&border_radius=12" width="42%" alt="Top languages"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rxt1k&bg_color=0d1022&color=22d3ee&line=9d7bff&point=ffffff&area=true&hide_border=true&radius=12" width="100%" alt="Activity graph"/>
+<img src="./assets/activity.svg" width="100%" alt="Weekly contributions over the past year"/>
 
 <img src="./assets/title-projects.svg" width="100%" alt="Projects"/>
 <a href="https://github.com/rxt1k/musick"><img src="./assets/project-musick.svg" width="49%" alt="musick"/></a>
