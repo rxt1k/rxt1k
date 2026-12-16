@@ -44,62 +44,106 @@ class S:
 
 
 
-C,R,B,K,Y='#f2ead8','#e8442e','#2341c4','#141414','#f2b41c'
-F="'Arial Black','Helvetica Neue',Arial,sans-serif"
-def big(x,y,s,sz,f,an='start',w=0):
-    g=tx(x,y,s,sz,f,900,an,F)
-    return g.replace('<text ',f'<text textLength="{w}" lengthAdjust="spacingAndGlyphs" ') if w else g
-def rect(x,y,w,h,f): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{f}"/>'
-def band(s,y,h,bg,fg,words,dur,rev=False):
-    g=''.join(big(i*900,y+h*.76,words,int(h*.68),fg,w=880) for i in range(2))
-    a,b=('-900 0','0 0') if rev else ('0 0','-900 0')
-    s.b.append(rect(0,y,900,h,bg)+f'<g><animateTransform attributeName="transform" type="translate" from="{a}" to="{b}" dur="{dur}s" repeatCount="indefinite"/>{g}</g>')
-who=['ritik','guest','friend','you']
+import math,json,os
+W_,D,G,V,A,P='#ffffff','#b9bfd9','#7ee0c3','#a99bff','#ffc93c','#ff9bbd'
+def api(path,key,fb):
+    try:
+        q=urllib.request.Request('https://api.github.com/'+path,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+        r=json.load(urllib.request.urlopen(q,timeout=30)); return r[key] if key else r
+    except Exception: return fb
+commits=api('search/commits?q=author:rxt1k&per_page=1','total_count',364)
+issues=api('search/issues?q=author:rxt1k+type:issue&per_page=1','total_count',2)
+prs=api('search/issues?q=author:rxt1k+type:pr&per_page=1','total_count',9)
+reviews=api('search/issues?q=reviewed-by:rxt1k+type:pr&per_page=1','total_count',1)
+repos=api('users/rxt1k/repos?per_page=100&type=owner',None,None)
+if repos:
+    own=[r for r in repos if not r['fork']]; nrepo=len(own); langs={}
+    for r in own:
+        if r['language']: langs[r['language']]=langs.get(r['language'],0)+1
+else:
+    nrepo=22; langs={'HTML':7,'JavaScript':4,'TypeScript':3,'Python':3,'C++':2,'CSS':1}
 cur=0
 for *_,c in (days if days[-1][2] else days[:-1])[::-1]:
     if not c: break
     cur+=1
+def panel(x,y,w,h): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.500"/>'
+class Glass(S):
+    def save(s,n):
+        defs=('<defs><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".17"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>'
+          '<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".65"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>'
+          '<filter id="bl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="45"/></filter></defs>')
+        blobs=''
+        for i,(fx,fy,c) in enumerate([(.12,.2,'#6d4bd8'),(.85,.35,'#1f9d8f'),(.5,.95,'#c2527e')]):
+            x,y=s.w*fx,s.h*fy
+            blobs+=f'<circle cx="{x}" cy="{y}" r="{min(s.w,s.h)*.32+30}" fill="{c}" opacity=".75" filter="url(#bl)"><animate attributeName="cx" values="{x};{x+90 if i%2 else x-90};{x}" dur="{11+i*3}s" repeatCount="indefinite"/></circle>'
+        css=''.join(s.css)+'@media (prefers-reduced-motion:reduce){*{animation:none!important}.cur{display:none}}'
+        open(f'assets/{n}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{s.w}" height="{s.h}" viewBox="0 0 {s.w} {s.h}"><style>{css}</style>{defs}<clipPath id="r"><rect width="{s.w}" height="{s.h}" rx="26"/></clipPath><g clip-path="url(#r)"><rect width="{s.w}" height="{s.h}" fill="#0b0d1f"/>{blobs}'+''.join(s.b+s.c)+'</g></svg>')
+who=['ritik','guest','friend','you']
+def T_(x,y,t): return tx(x,y,t,19,W_,700)
 
-s=S(560)
-for i,(l,bg,fg,dx) in enumerate([('R',R,C,-600),('I',Y,K,0),('T',B,C,0),('I',K,C,0),('K',C,R,600)]):
-    x=i*180
-    s.drag(rect(x,0,180,420,bg)+big(x+90,290,l,200,fg,'middle'),1+i*.5,x+90,200,dx,0 if dx else (-500 if i%2 else 500),who[i%4])
-band(s,420,70,K,C,'FULL-STACK  ●  3D WEB  ●  REAL-TIME  ●',12)
-band(s,490,70,C,K,'BCA STUDENT  ●  INDORE, INDIA  ●',15,True)
-s.save('poster',C)
+s=Glass(320)
+s.drag(panel(40,36,820,248)+tx(450,150,'Ritik',92,W_,800,'middle')+tx(450,196,'Full-stack developer, 3D web and real-time apps',21,W_,400,'middle')+tx(450,238,'BCA student in Indore, India  |  exploring shaders, WebGL and Rust',15,D,400,'middle'),1.6,700,80,0,-300,'ritik')
+s.save('hero')
 
-s=S(520)
-for i,(x,y,w,h,v,l,bg,fg) in enumerate([(0,0,540,320,total,'contributions in a year',B,C),(540,0,360,160,cur,'day current streak',Y,K),(540,160,360,160,best,'day best streak',R,C),(0,320,300,200,active,'active days',K,C),(300,320,300,200,top,'best single day',C,K),(600,320,300,200,round(total/max(active,1),1),'per active day',B,C)]):
-    sz=190 if i==0 else (86 if i<3 else 100)
-    s.drag(rect(x,y,w,h,bg)+big(x+28,y+h-62,v,sz,fg)+tx(x+30,y+h-24,l,20,fg,700),.8+i*.55,x+w-90,y+60,-700 if i%2==0 else 700,0,who[i%4])
-s.save('numbers',C)
+s=Glass(380)
+g=panel(20,20,420,340)+T_(44,56,'Activity radar'); cx,cy=230,218
+def pt(i,r): a=-math.pi/2+i*2*math.pi/5; return f'{cx+r*math.cos(a):.1f},{cy+r*math.sin(a):.1f}'
+for k in range(1,6): g+=f'<polygon points="{" ".join(pt(i,k*23) for i in range(5))}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="3 4"/>'
+for k,l in enumerate(['1','10','100','1K','10K']): g+=tx(cx+5,cy-(k+1)*23+11,l,10,D)
+vals=[commits,issues,prs,reviews,nrepo]
+rs=[23*min(5,1+math.log10(max(v,1))) if v else 0 for v in vals]
+for i,(n,v) in enumerate(zip(['Commit','Issue','PullReq','Review','Repo'],vals)):
+    x,y=map(float,pt(i,138).split(',')); g+=f'<line x1="{cx}" y1="{cy}" x2="{pt(i,115).split(",")[0]}" y2="{pt(i,115).split(",")[1]}" stroke="#fff" stroke-opacity=".25"/>'+tx(x,y+2,f'{n} {v}',13,W_,600,'middle')
+s.drag(g,1.2,330,190,-460,0,'ritik')
+poly=" ".join(pt(i,r) for i,r in enumerate(rs)); zero=" ".join([f'{cx},{cy}']*5)
+s.pop(f'<polygon points="{poly}" fill="{A}" fill-opacity=".45" stroke="{A}" stroke-width="3" stroke-linejoin="round"><animate attributeName="points" values="{zero};{poly};{poly}" keyTimes="0;.2;1" dur="16s" repeatCount="indefinite"/></polygon>',1.2)
+g=panel(460,20,420,340)+T_(484,56,'Languages by repo'); tot=sum(langs.values()) or 1; C_=2*math.pi*80; acc=0
+for i,(n,v) in enumerate(sorted(langs.items(),key=lambda q:-q[1])[:6]):
+    c=[A,V,G,P,'#6ec6ff','#e8e9f5'][i]; L=v/tot*C_
+    g+=f'<circle cx="580" cy="215" r="80" fill="none" stroke="{c}" stroke-width="34" stroke-dasharray="{L-3:.1f} {C_-L+3:.1f}" stroke-dashoffset="{-acc:.1f}" transform="rotate(-90 580 215)"/>'; acc+=L
+    g+=f'<circle cx="712" cy="{140+i*30}" r="6" fill="{c}"/>'+tx(726,145+i*30,f'{n} {v/tot*100:.0f}%',14,W_)
+s.drag(g+tx(580,221,nrepo,30,W_,800,'middle')+tx(580,241,'repos',12,D,400,'middle'),2.2,780,190,460,0,'guest')
+s.save('radar')
 
-s=S(430); s.b.append(big(30,62,'EVERY SINGLE DAY',38,K))
-first=datetime.date.fromisoformat(days[0][0]); off=(first.weekday()+1)%7
+s=Glass(360)
+for i,(v,l,c) in enumerate([(total,'contributions this year',A),(cur,'day current streak',G),(best,'day longest streak',P),(active,'active days',V)]):
+    x=20+i*218
+    s.drag(panel(x,20,206,130)+tx(x+103,90,v,48,c,800,'middle')+tx(x+103,126,l,13,W_,400,'middle'),.8+i*.4,x+150,70,0,-200,who[i])
+wk=[sum(c for *_,c in days[i:i+7]) for i in range(0,len(days),7)]; m=max(wk) or 1
+pts=' '.join(f'{46+i*808/(len(wk)-1):.1f},{320-v/m*105:.1f}' for i,v in enumerate(wk))
+s.drag(panel(20,166,860,176)+T_(44,200,'Contribution activity')+tx(856,200,f'peak week: {m}',13,D,400,'end')+f'<polygon points="46,320 {pts} 854,320" fill="{V}" fill-opacity=".25"/><polyline points="{pts}" fill="none" stroke="{V}" stroke-width="3" stroke-linejoin="round"/>',2.8,700,240,0,230,'ritik')
+s.save('streak')
+
+s=Glass(540); s.b.append(panel(20,20,860,500)+T_(44,58,'3D contribution calendar'))
+first=datetime.date.fromisoformat(days[0][0]); off=(first.weekday()+1)%7; wks={}
 for d,l,c in days:
-    n=(datetime.date.fromisoformat(d)-first).days+off; w,r=n//7,n%7
-    x,y=30+w*15.9,115+r*22; rad=2+(min(c/top,1)**.5)*8 if c else 2
-    col=[K,B,B,R,R][l] if c else '#b9b09c'
-    beg=w*.07
-    s.b.append(f'<circle cx="{x}" cy="{y}" r="{rad:.1f}" fill="{col}"><animate attributeName="r" values="{rad:.1f};{rad*1.7:.1f};{rad:.1f};{rad:.1f}" keyTimes="0;.08;.16;1" dur="6s" begin="{beg:.2f}s" repeatCount="indefinite"/></circle>')
-M={}
-for d,l,c in days: M[d[:7]]=M.get(d[:7],0)+c
-keys=sorted(M)[-12:]; mx=max(M[k] for k in keys) or 1
-for i,k in enumerate(keys):
-    x=30+i*71; h=max(3,M[k]/mx*100); t=1.5+i*.25
-    a=s.kf([(0,'transform:scaleY(0)'),(t,'transform:scaleY(0)'),(t+.6,'transform:scaleY(1)'),(15.4,'transform:scaleY(1)'),(T,'transform:scaleY(0)')])
-    s.css.append(f'.m{i}{{transform-origin:0 380px}}')
-    s.b.append(f'<g class="m{i}"><g class="{a}" style="transform-origin:0 380px">'+rect(x,380-h,58,h,R if M[k]==mx else K)+'</g></g>'+tx(x+29,375-h,M[k],13,K,700,'middle')+tx(x+29,402,datetime.date.fromisoformat(k+'-01').strftime('%b'),13,K,700,'middle'))
-s.save('days',C)
+    n=(datetime.date.fromisoformat(d)-first).days+off; wks.setdefault(n//7,[]).append((n%7,l,c))
+a,b=12.6,6
+for w,v in sorted(wks.items()):
+    g=''
+    for r,l,c in sorted(v):
+        x=130+(w-r)*a; y=165+(w+r)*b; z=4+(c/top)**.6*85 if c else 3
+        col=['#ffffff','#3fa89a','#5fd0b4','#a99bff','#ffc93c'][l]; o=.14 if not c else .95
+        g+=f'<g fill="{col}" stroke="#fff" stroke-opacity=".25" stroke-width=".6"><path d="M{x-a} {y-z}L{x} {y+b-z}V{y+b}L{x-a} {y}Z" fill-opacity="{o*.55:.2f}"/><path d="M{x} {y+b-z}L{x+a} {y-z}V{y}L{x} {y+b}Z" fill-opacity="{o*.75:.2f}"/><path d="M{x} {y-b-z}L{x+a} {y-z}L{x} {y+b-z}L{x-a} {y-z}Z" fill-opacity="{o:.2f}"/></g>'
+    s.pop(g,.5+w*.08)
+s.save('calendar')
 
-P=[('musick','Music project',R,C),('cafesys','Cafe system',Y,K),('spiderman-multi','Multiplayer web game',B,C),('indore-sim-2d','2D simulation',K,C),('Ritmator','On my GitHub',C,K),('ritikql','On my GitHub',R,C)]
-for i,(n,d,bg,fg) in enumerate(P):
-    s=S(220,450)
-    g=rect(0,0,450,220,bg)+big(24,124,n.upper(),38,fg,w=min(402,len(n)*34))+tx(26,162,d,18,fg,700)+big(426,56,'↗',38,fg,'end')+f'<rect x="24" y="186" height="8" width="60" fill="{fg}"><animate attributeName="width" values="60;400;60" dur="{5+i*.4}s" repeatCount="indefinite"/></rect>'
-    s.drag(g,1+i*.4,330,90,-500 if i%2==0 else 500,0,who[i%4]); s.save('p-'+n,C)
+s=Glass(210)
+def rank(v,a_,b_,c_): return 'S' if v>=a_ else 'A' if v>=b_ else 'B' if v>=c_ else 'C'
+for i,(n,v,t) in enumerate([('Commits',commits,(1000,300,50)),('Pull requests',prs,(50,10,3)),('Issues',issues,(50,10,3)),('Reviews',reviews,(50,10,3)),('Repos',nrepo,(50,20,8)),('Streak',best,(30,14,7))]):
+    x=20+i*145; k=rank(v,*t)
+    s.drag(panel(x,20,135,170)+f'<circle cx="{x+67}" cy="78" r="34" fill="{A}" fill-opacity=".2" stroke="{A}" stroke-width="3"/>'+tx(x+67,91,k,36,A,800,'middle')+tx(x+67,142,n,14,W_,700,'middle')+tx(x+67,166,v,13,D,400,'middle'),.8+i*.35,x+100,60,0,260,who[i%4])
+s.save('trophies')
 
-s=S(360)
-for i,(words,bg,fg) in enumerate([('REACT  ●  NEXT.JS  ●  TYPESCRIPT  ●  TAILWIND  ●',R,C),('NODE  ●  EXPRESS  ●  PYTHON  ●  C++  ●  VITE  ●',Y,K),('MONGODB  ●  MYSQL  ●  FIREBASE  ●  SUPABASE  ●',B,C),('GIT  ●  DOCKER  ●  LINUX  ●  FIGMA  ●  POSTMAN  ●',C,K),('THREE.JS  ●  WEBGL  ●  GLSL  ●  RUST  ●',K,C)]):
-    band(s,i*72,72,bg,fg,words,14+i*2,i%2==1)
-s.save('tools',C)
-print(total,cur,best)
+R=[('formula-insights-api','Python','F1 data API (fork)'),('musick','TypeScript','Music project'),('cafesys','TypeScript','Cafe system'),('spiderman-multi','HTML','Multiplayer web game'),('indore-sim-2d','HTML','2D simulation'),('Ritmator','HTML','On my GitHub'),('ritikql','JavaScript','On my GitHub'),('vidcall','JavaScript','Video calling project'),('JOCKY_lang','C++','Language project')]
+for i,(n,l,d) in enumerate(R[1:]):
+    s=Glass(160,440)
+    s.drag(panel(14,14,412,132)+tx(36,56,n,23,W_,800)+tx(36,88,d,14,D)+f'<circle cx="42" cy="119" r="6" fill="{A}"/>'+tx(56,124,l,13,W_),.8+i*.3,340,60,-460 if i%2==0 else 460,0,who[i%4]); s.save('repo-'+n)
+
+s=Glass(330); s.b.append(panel(20,20,860,290)+T_(44,58,'Tech stack'))
+for r,items in enumerate(['HTML CSS JavaScript TypeScript React Next.js Tailwind Three.js Vite','Node.js Express Python C++ MySQL MongoDB','Firebase Supabase Vercel Netlify Docker Linux','Git GitHub Postman VSCode Figma GLSL WebGL Rust']):
+    x=44; g=''
+    for it in items.split(): w=len(it)*8+20; g+=f'<rect x="{x}" y="{80+r*54}" width="{w}" height="40" rx="20" fill="url(#glass)" stroke="url(#edge)"/>'+tx(x+w/2,105+r*54,it,13,W_,600,'middle'); x+=w+6
+    s.drag(g,1+r*.6,min(x,820),100+r*54,800 if r%2 else -800,0,who[r])
+s.save('stack')
+print(commits,issues,prs,reviews,nrepo,total,cur,best)
