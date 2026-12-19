@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 <img src="./assets/hero.svg" width="100%" alt="Ritik, full-stack developer"/>
 
 ![Followers](https://img.shields.io/github/followers/rxt1k?style=for-the-badge&labelColor=1d1d1f&color=6d6a66&logo=github)
