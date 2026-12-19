@@ -25,6 +25,6 @@
 
 <img src="./assets/stack.svg" width="100%" alt="Tech stack"/>
 
-[![Instagram](https://img.shields.io/badge/Instagram-rit17k-1d1d1f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rit17k)
+
 
 </div>
